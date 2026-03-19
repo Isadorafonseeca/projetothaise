@@ -1,0 +1,13 @@
+{% extends 'home/base.html' %}
+{% block title %}Cadastrar Livro{% endblock %}
+{% block content %}
+<h1>Cadastrar Livro</h1>
+<form method="post" onsubmit="return validarFormulario();">
+    {% csrf_token %}
+    <table>
+    {{ form.as_table }}
+    </table>
+    <button type="submit">Cadastrar</button>
+    <button type="reset">Limpar</button>
+</form>
+{% endblock %}

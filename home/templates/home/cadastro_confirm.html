@@ -1,0 +1,9 @@
+{% extends 'home/base.html' %}
+{% block title %}Confirmação de Cadastro{% endblock %}
+{% block content %}
+<h1>Livro cadastrado com sucesso</h1>
+<p>Título: {{ livro.titulo }}</p>
+<p>Autor: {{ livro.autor }}</p>
+<p><a href="{% url 'home:detalhe' livro.pk %}">Ver detalhes</a></p>
+<p><a href="{% url 'home:listar' %}">Voltar à lista</a></p>
+{% endblock %}

@@ -1,0 +1,15 @@
+{% extends 'home/base.html' %}
+{% block title %}Detalhes do Livro{% endblock %}
+{% block content %}
+<h1>{{ livro.titulo }}</h1>
+<p><strong>Autor:</strong> {{ livro.autor }}</p>
+<p><strong>Editora:</strong> {{ livro.editora }}</p>
+<p><strong>Ano:</strong> {{ livro.ano }}</p>
+<p><strong>Páginas:</strong> {{ livro.paginas }}</p>
+<p><strong>Categoria:</strong> {{ livro.categoria }}</p>
+<p><strong>ISBN:</strong> {{ livro.isbn }}</p>
+<p><strong>Idioma:</strong> {{ livro.idioma }}</p>
+<p><strong>Descrição:</strong> {{ livro.descricao }}</p>
+<p><strong>Cadastrado por:</strong> {{ livro.cadastrado_por }}</p>
+<p><a href="{% url 'home:excluir_confirm' livro.pk %}">Excluir este livro</a></p>
+{% endblock %}

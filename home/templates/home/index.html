@@ -1,0 +1,11 @@
+{% extends 'home/base.html' %}
+{% block title %}Home - Sistema de Livros{% endblock %}
+{% block content %}
+<h1>Bem-vindo ao Sistema de Cadastro de Livros</h1>
+<p>Use o menu para navegar pelo sistema.</p>
+<ul>
+    <li><a href="{% url 'home:cadastrar' %}">Cadastrar um novo livro</a></li>
+    <li><a href="{% url 'home:consultar' %}">Consultar por nome</a></li>
+    <li><a href="{% url 'home:listar' %}">Listar todos os livros</a></li>
+</ul>
+{% endblock %}

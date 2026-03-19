@@ -1,0 +1,11 @@
+{% extends 'home/base.html' %}
+{% block title %}Consultar Livro{% endblock %}
+{% block content %}
+<h1>Consultar por Nome</h1>
+<form action="{% url 'home:consulta_resultado' %}" method="get">
+    {% csrf_token %}
+    <label for="id_nome">Nome:</label>
+    <input type="text" name="nome" id="id_nome">
+    <button type="submit">Buscar</button>
+</form>
+{% endblock %}

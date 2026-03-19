@@ -1,0 +1,14 @@
+{% extends 'home/base.html' %}
+{% block title %}Resultados da Consulta{% endblock %}
+{% block content %}
+<h1>Resultados para "{{ nome }}"</h1>
+{% if resultados %}
+    <ul>
+    {% for l in resultados %}
+        <li><a href="{% url 'home:detalhe' l.pk %}">{{ l.titulo }} — {{ l.autor }}</a></li>
+    {% endfor %}
+    </ul>
+{% else %}
+    <p>Nenhum livro encontrado.</p>
+{% endif %}
+{% endblock %}
